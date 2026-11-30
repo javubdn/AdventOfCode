@@ -35,7 +35,6 @@ class Utils {
         
         let subClusters = clusters(array.dropLast())
         subClusters.forEach { item in
-            result.append(item)
             result.append(item + [array.last!])
         }
         return result
