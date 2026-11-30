@@ -29,7 +29,6 @@ class Utils {
     
     
     static func combinations(_ number: Int, in parts: Int) -> [[Int]] {
-        var result  = [[Int]]()
         return Array(Set(result))
     }
     
