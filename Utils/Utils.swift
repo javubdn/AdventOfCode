@@ -28,7 +28,6 @@ class Utils {
     }
     
     
-    static func combinations(_ number: Int, in parts: Int) -> [[Int]] {
     }
     
     static func clusters<T>(_ array: Array<T>) -> [[T]] {
