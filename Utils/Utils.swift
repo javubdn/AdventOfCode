@@ -33,7 +33,6 @@ class Utils {
         let n = array.count
         var result: [[T]] = []
         
-        return result
     }
     
     static func countChars(_ input: String) -> [String: Int] {
