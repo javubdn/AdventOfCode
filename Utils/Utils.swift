@@ -34,7 +34,6 @@ class Utils {
         var result: [[T]] = []
         
         let subClusters = clusters(array.dropLast())
-        subClusters.forEach { item in
         }
         return result
     }
