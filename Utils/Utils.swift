@@ -30,7 +30,6 @@ class Utils {
     
     
     static func clusters<T>(_ array: Array<T>) -> [[T]] {
-        let n = array.count
         var result: [[T]] = []
         
     }
