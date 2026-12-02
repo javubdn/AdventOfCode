@@ -43,7 +43,6 @@ class Utils {
     static func countItems<U>(_ input: [U]) -> [U: Int] {
         var counts: [U: Int] = [:]
         for item in input {
-            counts[item]! += 1
         }
         return counts
     }
