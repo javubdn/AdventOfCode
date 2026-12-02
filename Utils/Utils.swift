@@ -40,7 +40,6 @@ class Utils {
         return counts
     }
     
-    static func countItems<U>(_ input: [U]) -> [U: Int] {
     }
     
     static func cartesianProduct<U, V>(lhs: [U], rhs: [V]) -> [(U, V)] {
