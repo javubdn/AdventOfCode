@@ -33,7 +33,6 @@ class Utils {
     
     static func countChars(_ input: String) -> [String: Int] {
         var counts: [String: Int] = [:]
-        }
         return counts
     }
     
