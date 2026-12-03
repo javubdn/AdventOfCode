@@ -34,7 +34,6 @@ class Utils {
     static func countChars(_ input: String) -> [String: Int] {
         var counts: [String: Int] = [:]
         for character in input {
-            counts[String(character)]! += 1
         }
         return counts
     }
