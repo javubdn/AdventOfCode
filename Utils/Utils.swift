@@ -59,7 +59,6 @@ class Utils {
                                   in segments: [((Int, Int), (Int, Int))],
                                   horizontal: Bool) -> [(Int, Int)] {
         var instersectItems: [(Int, Int)] = []
-        }
         return instersectItems
     }
     
