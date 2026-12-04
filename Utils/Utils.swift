@@ -42,7 +42,6 @@ class Utils {
     }
     
     
-    }
     
     static func isPrime(_ n: Int) -> Bool {
         guard n > 1 else { return false }
