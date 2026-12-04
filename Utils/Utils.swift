@@ -42,7 +42,6 @@ class Utils {
     }
     
     
-    static func manhattanDistance3D(_ point1: (Int, Int, Int), _ point2: (Int, Int, Int)) -> Int {
     }
     
     static func isPrime(_ n: Int) -> Bool {
