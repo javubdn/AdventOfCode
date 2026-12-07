@@ -64,7 +64,6 @@ class Utils {
     
     
     
-    static func binarySearchBy(_ range: (Int, Int), fn: (Int) -> Int) -> Int {
     }
     
 }
