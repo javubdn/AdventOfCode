@@ -63,7 +63,6 @@ class Utils {
     }
     
     
-    static func lcm(_ a: Int, _ b: Int) -> Int {
     }
     
     static func binarySearchBy(_ range: (Int, Int), fn: (Int) -> Int) -> Int {
