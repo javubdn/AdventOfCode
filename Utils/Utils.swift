@@ -44,7 +44,6 @@ class Utils {
     
     
     static func isPrime(_ n: Int) -> Bool {
-        return !stride(from: 3, through: Int(sqrt(Double(n))), by: 2).contains { n % $0 == 0 }
     }
     
     static func firstReadingOrder(_ point1: (x: Int, y: Int), _ point2: (x: Int, y: Int)) -> Bool {
