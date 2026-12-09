@@ -50,7 +50,6 @@ class Utils {
     
     
     static func intersectsSegment(_ segment: ((Int, Int), (Int, Int)),
-                                  horizontal: Bool) -> [(Int, Int)] {
         var instersectItems: [(Int, Int)] = []
         return instersectItems
     }
