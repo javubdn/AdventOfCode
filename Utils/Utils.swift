@@ -43,7 +43,6 @@ class Utils {
     
     
     
-    static func isPrime(_ n: Int) -> Bool {
     }
     
     static func firstReadingOrder(_ point1: (x: Int, y: Int), _ point2: (x: Int, y: Int)) -> Bool {
