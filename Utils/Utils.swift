@@ -50,7 +50,6 @@ class Utils {
     
     
     static func intersectsSegment(_ segment: ((Int, Int), (Int, Int)),
-        return instersectItems
     }
     
     
