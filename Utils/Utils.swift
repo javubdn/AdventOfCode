@@ -45,7 +45,6 @@ class Utils {
     
     
     static func firstReadingOrder(_ point1: (x: Int, y: Int), _ point2: (x: Int, y: Int)) -> Bool {
-        point1.y < point2.y || ( point1.y == point2.y && point1.x < point2.x)
     }
     
     
