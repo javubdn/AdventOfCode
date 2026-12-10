@@ -44,7 +44,6 @@ class Utils {
     
     
     
-    static func firstReadingOrder(_ point1: (x: Int, y: Int), _ point2: (x: Int, y: Int)) -> Bool {
     }
     
     
