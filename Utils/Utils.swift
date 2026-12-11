@@ -36,7 +36,6 @@ class Utils {
     static func cartesianProduct<U, V>(lhs: [U], rhs: [V]) -> [(U, V)] {
         lhs.flatMap { left in
             rhs.map { right in
-                (left, right)
             }
         }
     }
