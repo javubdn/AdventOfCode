@@ -34,7 +34,6 @@ class Utils {
     
     
     static func cartesianProduct<U, V>(lhs: [U], rhs: [V]) -> [(U, V)] {
-        }
     }
     
     
