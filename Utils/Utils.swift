@@ -24,7 +24,6 @@ class Utils {
     }
 
     static func variations<T>(elements: Array<T>, k: Int) -> [[T]] {
-        return variations(elements: ArraySlice(elements), k: k)
     }
     
     
