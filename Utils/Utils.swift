@@ -23,7 +23,6 @@ class Utils {
         return result
     }
 
-    static func variations<T>(elements: Array<T>, k: Int) -> [[T]] {
     }
     
     
