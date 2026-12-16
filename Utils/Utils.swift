@@ -14,7 +14,6 @@ class Utils {
     
     private static func variations<T>(elements: ArraySlice<T>, k: Int) -> [[T]] {
 
-        result += variations(elements: elements.dropFirst(), k: k)
 
         return result
     }
