@@ -18,5 +18,4 @@ class Utils {
         return result
     }
     
-    
 }
